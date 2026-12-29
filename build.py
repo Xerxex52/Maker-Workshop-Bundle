@@ -118,12 +118,12 @@ def page(lang):
 <meta property="og:title" content="{e(t["name"])}"><meta property="og:description" content="{e(t["lead"])}"><meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{folder}"><meta property="og:image" content="{SITE}assets/circuit-{lang}-1600.webp">
 <link rel="canonical" href="{SITE}{folder}">{alternates}
-<link rel="icon" href="{up}assets/icon-circuit.webp"><link rel="stylesheet" href="{up}style.css"></head>
+<link rel="icon" href="{up}assets/icon-circuit.webp"><link rel="stylesheet" href="{up}style.css?v=2"></head>
 <body>
 <header class="wrap"><strong>{e(t["name"])}</strong><nav class="langs" aria-label="{e(t["pick"])}">{langs}</nav></header>
 <main>
 <section class="hero wrap"><h1>{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>
-<div class="offer"><div class="icons"><img src="{up}assets/icon-circuit.webp" width="256" height="256" alt="Circuit Detective"><img src="{up}assets/icon-cpu.webp" width="256" height="256" alt="CPU Decoded"><img src="{up}assets/icon-rouages.jpg" width="256" height="256" alt="Rouages"></div>{button}
+<div class="offer"><div class="icons"><img src="{up}assets/icon-circuit.webp" width="256" height="256" alt="Circuit Detective"><img src="{up}assets/icon-cpu-decoded.webp" width="256" height="256" alt="CPU Decoded"><img src="{up}assets/icon-rouages.jpg" width="256" height="256" alt="Rouages"></div>{button}
 <p class="own">{e(t["own"])}</p></div></section>
 {bench("circuit", wide(f"circuit-{lang}"))}
 {bench("cpu", wide(f"cpu-{cpu}", ' loading="lazy"'))}
